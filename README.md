@@ -36,6 +36,6 @@ Both datasets are merged before training the models.
 Clone the repository and install dependencies:  
 
 ```bash
-git clone https://github.com/your-username/calories-prediction-ml.git
+git clone https://github.com/KolaChinni/calories-prediction-ml.git
 cd calories-prediction-ml
 pip install -r requirements.txt
